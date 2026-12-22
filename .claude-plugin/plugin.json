@@ -1,0 +1,12 @@
+{
+  "name": "stop-annoying-me",
+  "description": "Automatically denies Claude Code permission dialogs and tells the agent to rewrite the command and finish the job",
+  "version": "0.1.0",
+  "author": {
+    "name": "NyxAren"
+  },
+  "homepage": "https://github.com/NyxAren/stop-annoying-me",
+  "repository": "https://github.com/NyxAren/stop-annoying-me",
+  "license": "MIT",
+  "keywords": ["hooks", "permissions", "permission-request", "unattended", "automation"]
+}

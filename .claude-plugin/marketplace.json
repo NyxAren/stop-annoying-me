@@ -1,0 +1,15 @@
+{
+  "name": "stop-annoying-me",
+  "description": "Marketplace for the stop-annoying-me plugin",
+  "owner": {
+    "name": "NyxAren"
+  },
+  "plugins": [
+    {
+      "name": "stop-annoying-me",
+      "description": "Automatically denies Claude Code permission dialogs and tells the agent to rewrite the command and finish the job",
+      "source": "./",
+      "homepage": "https://github.com/NyxAren/stop-annoying-me"
+    }
+  ]
+}
